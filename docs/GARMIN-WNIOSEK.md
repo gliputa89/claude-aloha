@@ -15,14 +15,14 @@ Pola poniżej spisane z formularza 22.11.2026, w tej samej kolejności. Odpowied
 | Co | Stan | Uwaga |
 |---|---|---|
 | Publiczna strona | ✅ `https://www.alohatraining.app/en` odpowiada | – |
-| Polityka prywatności | ⚠️ `https://www.alohatraining.app/en/privacy` odpowiada | sekcja o **Apple Zdrowie** dopisana w repo 22.11.2026, jeszcze nieopublikowana – patrz niżej |
+| Polityka prywatności | ✅ `https://www.alohatraining.app/en/privacy` odpowiada | sekcja o **Apple Zdrowie** opublikowana 30.11.2026 |
 | Imię i nazwisko, stanowisko osoby kontaktowej | ❌ do wpisania | wniosek musi złożyć firma, która jest właścicielem aplikacji |
 | Liczba użytkowników w 12 miesięcy | ❓ do decyzji | propozycja: `100-1000` (sekcja 2) |
 | Model biznesowy | ❓ do potwierdzenia | opisałem: dziś za darmo, potem subskrypcja |
 
 **Apple Zdrowie w polityce prywatności.** Opublikowana polityka wymieniała tylko Stravę, choć aplikacja pobiera już
 biegi z Apple Zdrowie. Sekcja 7 „Apple Zdrowie i Apple Watch” jest dopisana w `apps/web/lib/legal/privacy-pl.tsx`
-i `privacy-en.tsx`. Przed wysłaniem wniosku: wdrożyć stronę. Data „Obowiązuje od” polityki to teraz
+i `privacy-en.tsx` i opublikowana 30.11.2026. Data „Obowiązuje od” polityki to
 22 listopada 2026 (`legalEffective.privacy` w `operator.ts`); regulamin zostaje z 12 listopada.
 
 **Sekcja o Garminie w polityce.** Szkic jest w sekcji 4. Nie wstawiałem go do opublikowanej polityki, bo integracja
