@@ -81,7 +81,7 @@ export const privacyEn: LegalDocument = {
                     from your runs (average, maximum and how it changed during the run), and messages to the
                     coach in which you write about your health. See section 3.
                   </td>
-                  <td>You, Strava</td>
+                  <td>You, Strava, Apple Health</td>
                 </tr>
                 <tr>
                   <td>Coach conversations</td>
@@ -101,10 +101,19 @@ export const privacyEn: LegalDocument = {
                   <td>Strava, after you connect your account</td>
                 </tr>
                 <tr>
+                  <td>Apple Health (optional)</td>
+                  <td>
+                    Runs and walks from the last 30 days: date, time, distance, elevation gain, pace over
+                    successive segments and, with health data consent, heart rate. We do not read your GPS
+                    route or any other Apple Health data. See section 7.
+                  </td>
+                  <td>Your iPhone, after you turn on Apple Health in Profile</td>
+                </tr>
+                <tr>
                   <td>Approximate location (optional)</td>
                   <td>
                     Coordinates rounded to 0.1° (about 10 km) and the name of the place, needed for the
-                    weather forecast. See section 7.
+                    weather forecast. See section 8.
                   </td>
                   <td>Your phone, with system permission, or a place name you type</td>
                 </tr>
@@ -150,7 +159,10 @@ export const privacyEn: LegalDocument = {
           <p>The consent covers:</p>
           <ul>
             <li>the daily check-in: how you feel and the “little sleep” and “something hurts” tags,</li>
-            <li>heart rate from runs imported from Strava and what we conclude from it in the workout review,</li>
+            <li>
+              heart rate from runs imported from Strava or Apple Health and what we conclude from it in the
+              workout review,
+            </li>
             <li>messages to the coach in which you write about pain, injury, illness or medication,</li>
             <li>your answer to the starting survey question about injuries and contraindications.</li>
           </ul>
@@ -187,8 +199,11 @@ export const privacyEn: LegalDocument = {
               </thead>
               <tbody>
                 <tr>
-                  <td>Creating your account, building and running your plan, coach conversations, weather, Strava</td>
-                  <td>Account, survey, plan, conversations, Strava, approximate location</td>
+                  <td>
+                    Creating your account, building and running your plan, coach conversations, weather,
+                    Strava, Apple Health
+                  </td>
+                  <td>Account, survey, plan, conversations, Strava, Apple Health, approximate location</td>
                   <td>
                     Performance of the contract for using the app (Article 6(1)(b) GDPR), that is the{" "}
                     <a href={legalPath.terms.en}>Terms of Service</a>
@@ -219,7 +234,8 @@ export const privacyEn: LegalDocument = {
           </div>
           <p>
             Providing data is voluntary, but without an e-mail address and your survey answers we cannot
-            create an account or build a plan. Strava, location and health data are entirely optional.
+            create an account or build a plan. Strava, Apple Health, location and health data are entirely
+            optional.
           </p>
           <p>
             The app automatically matches workouts to your answers and results, which is a form of profiling.
@@ -245,7 +261,7 @@ export const privacyEn: LegalDocument = {
             <li>your plan and the status and ratings of your workouts,</li>
             <li>
               the actual distance, time and pace of a run and what we conclude from how it went, including
-              when this comes from Strava; with health data consent also conclusions from heart rate (for
+              when this comes from Strava or Apple Health; with health data consent also conclusions from heart rate (for
               example how it drifted during the run), but not the raw heart rate recording,
             </li>
             <li>the most recent messages in your AI coach conversation,</li>
@@ -287,6 +303,39 @@ export const privacyEn: LegalDocument = {
             When you disconnect Strava in Profile, we revoke access on Strava’s side and delete the imported
             activities and tokens. Only the distance and time of workouts already marked as done remain in
             your plan.
+          </p>
+        </>
+      ),
+    },
+    {
+      id: "apple-health",
+      title: "Apple Health and Apple Watch",
+      body: (
+        <>
+          <p>
+            On an iPhone you can turn on importing runs from Apple Health in Profile. iOS then asks you for
+            access – we request read access only, to workouts, distance and heart rate. We never write
+            anything to Apple Health.
+          </p>
+          <p>
+            When you open the app, your phone reads runs and walks from the last 30 days and sends them to
+            our server: date, time, distance, elevation gain and how the pace changed. We store heart rate
+            only if you have given health data consent – without it the server discards it. We do not read
+            your GPS route or any other Apple Health data, such as sleep, weight or steps.
+          </p>
+          <p>
+            A run you delete in Apple Health is removed from our records at the next import. When you
+            disconnect Apple Health in Profile, new runs stop being imported, while runs imported earlier
+            stay in your workout history until you delete your account; if you want them removed sooner,
+            write to us. You revoke the data access itself in iPhone Settings → Health.
+          </p>
+          <p>
+            We use Apple Health data only to mark workouts as done, review your runs and adapt your plan. We
+            do not use it for advertising or marketing, do not sell it and do not pass it to data brokers.
+          </p>
+          <p>
+            You send a workout to Apple Watch yourself, with the button on the workout. It goes from your
+            phone to the Workout app through iOS, without passing through our server.
           </p>
         </>
       ),
@@ -345,6 +394,11 @@ export const privacyEn: LegalDocument = {
                   <td>Strava</td>
                   <td>The source of your runs, if you connect your account</td>
                   <td>From us: only requests for your activities</td>
+                </tr>
+                <tr>
+                  <td>Apple (Health)</td>
+                  <td>The source of your runs, if you turn on Apple Health</td>
+                  <td>From us: nothing – the app reads your runs on your phone</td>
                 </tr>
                 <tr>
                   <td>Open-Meteo</td>
@@ -413,6 +467,10 @@ export const privacyEn: LegalDocument = {
               or delete your account.
             </li>
             <li>
+              <strong>Apple Health runs:</strong> until you delete the run in Apple Health (while Apple
+              Health is turned on) or delete your account.
+            </li>
+            <li>
               <strong>Content of AI calls in our logs:</strong> 30 days.
             </li>
             <li>
@@ -477,14 +535,14 @@ export const privacyEn: LegalDocument = {
             </li>
           </ul>
           <p>
-            We delete the account and all related data – plan, workouts, check-ins, conversations, Strava
-            activities and records of AI calls. Only the record of deletion (e-mail address and date) described
-            in section 10 remains.
+            We delete the account and all related data – plan, workouts, check-ins, conversations, Strava and
+            Apple Health activities and records of AI calls. Only the record of deletion (e-mail address and date) described
+            in section 11 remains.
           </p>
           <p>
             When we delete your account – in the app or at your e-mail request – we also revoke the app’s access to your Strava account and,
             if you sign in with Apple, revoke the link to your Apple ID. You can also revoke access yourself in
-            your Strava, Apple ID or Google account settings.
+            your Strava, Apple ID or Google account settings, and access to Apple Health in iPhone Settings.
           </p>
         </>
       ),

@@ -47,7 +47,7 @@ export function LegalPage({ lang, doc, document }: { lang: Locale; doc: LegalDoc
             {document.title}
           </h1>
           <p className="mt-4 text-sm font-semibold text-text-muted">
-            {t.effective}: {legalEffective[lang]}
+            {t.effective}: {legalEffective[doc][lang]}
           </p>
           <div className="legal mt-8 text-lg">{document.lead}</div>
         </div>

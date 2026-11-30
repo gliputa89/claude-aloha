@@ -11,5 +11,11 @@ export const operator = {
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "biuro@posadzimy.pl",
 } as const;
 
-/** Data, od której obowiązują bieżące wersje dokumentów (zgodna z TERMS_VERSION w aplikacji: 2026-11). */
-export const legalEffective = { pl: "12 listopada 2026 r.", en: "12 November 2026" } as const;
+/**
+ * Daty, od których obowiązują bieżące wersje dokumentów – osobno dla każdego, bo zmieniają się niezależnie.
+ * Wersja zgód w aplikacji (TERMS_VERSION) to nadal 2026-11.
+ */
+export const legalEffective = {
+  privacy: { pl: "22 listopada 2026 r.", en: "22 November 2026" },
+  terms: { pl: "12 listopada 2026 r.", en: "12 November 2026" },
+} as const;

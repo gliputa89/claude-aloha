@@ -80,7 +80,7 @@ export const privacyPl: LegalDocument = {
                     maksymalne i przebieg w trakcie biegu), wiadomości do trenera, w których piszesz o
                     zdrowiu. Szczegóły w punkcie 3.
                   </td>
-                  <td>Od Ciebie, ze Stravy</td>
+                  <td>Od Ciebie, ze Stravy, z Apple Zdrowie</td>
                 </tr>
                 <tr>
                   <td>Rozmowy z trenerem</td>
@@ -97,10 +97,19 @@ export const privacyPl: LegalDocument = {
                   <td>Ze Stravy, po Twoim połączeniu konta</td>
                 </tr>
                 <tr>
+                  <td>Apple Zdrowie (opcjonalnie)</td>
+                  <td>
+                    Biegi i marsze z ostatnich 30 dni: data, czas, dystans, przewyższenie, tempo na kolejnych
+                    odcinkach, a za zgodą na dane o zdrowiu także tętno. Nie odczytujemy trasy GPS ani innych
+                    danych z Apple Zdrowie. Szczegóły w punkcie 7.
+                  </td>
+                  <td>Z Twojego iPhone’a, po włączeniu Apple Zdrowie w Profilu</td>
+                </tr>
+                <tr>
                   <td>Przybliżona lokalizacja (opcjonalnie)</td>
                   <td>
                     Współrzędne zaokrąglone do 0,1° (około 10 km) i nazwa miejscowości, potrzebne do prognozy
-                    pogody. Szczegóły w punkcie 7.
+                    pogody. Szczegóły w punkcie 8.
                   </td>
                   <td>Z telefonu, za zgodą systemową, albo z wpisanej nazwy miejsca</td>
                 </tr>
@@ -149,7 +158,7 @@ export const privacyPl: LegalDocument = {
           <p>Zgoda obejmuje:</p>
           <ul>
             <li>codzienny check-in: samopoczucie i znaczniki „mało snu”, „coś boli”,</li>
-            <li>tętno z biegów pobieranych ze Stravy i wnioski z niego w ocenie treningu,</li>
+            <li>tętno z biegów pobieranych ze Stravy lub z Apple Zdrowie i wnioski z niego w ocenie treningu,</li>
             <li>wiadomości do trenera, w których piszesz o bólu, kontuzji, chorobie lub lekach,</li>
             <li>odpowiedź na pytanie o kontuzje i przeciwwskazania z ankiety startowej.</li>
           </ul>
@@ -186,8 +195,11 @@ export const privacyPl: LegalDocument = {
               </thead>
               <tbody>
                 <tr>
-                  <td>Założenie konta, ułożenie i prowadzenie planu, rozmowa z trenerem, pogoda, Strava</td>
-                  <td>Konto, ankieta, plan, rozmowy, Strava, przybliżona lokalizacja</td>
+                  <td>
+                    Założenie konta, ułożenie i prowadzenie planu, rozmowa z trenerem, pogoda, Strava, Apple
+                    Zdrowie
+                  </td>
+                  <td>Konto, ankieta, plan, rozmowy, Strava, Apple Zdrowie, przybliżona lokalizacja</td>
                   <td>
                     Wykonanie umowy o korzystanie z aplikacji (art. 6 ust. 1 lit. b RODO), czyli{" "}
                     <a href={legalPath.terms.pl}>Regulaminu</a>
@@ -218,7 +230,7 @@ export const privacyPl: LegalDocument = {
           </div>
           <p>
             Podanie danych jest dobrowolne, ale bez adresu e-mail i odpowiedzi z ankiety nie założymy konta
-            ani nie ułożymy planu. Strava, lokalizacja i dane o zdrowiu są w pełni opcjonalne.
+            ani nie ułożymy planu. Strava, Apple Zdrowie, lokalizacja i dane o zdrowiu są w pełni opcjonalne.
           </p>
           <p>
             Aplikacja automatycznie dobiera treningi do Twoich odpowiedzi i wyników, co jest formą
@@ -245,7 +257,7 @@ export const privacyPl: LegalDocument = {
             <li>plan, statusy i oceny treningów,</li>
             <li>
               faktyczny dystans, czas i tempo biegu oraz wnioski z jego przebiegu, także jeśli pochodzą ze
-              Stravy; za zgodą na dane o zdrowiu również wnioski z tętna (na przykład jego narastanie w
+              Stravy lub z Apple Zdrowie; za zgodą na dane o zdrowiu również wnioski z tętna (na przykład jego narastanie w
               trakcie biegu), bez surowego zapisu tętna,
             </li>
             <li>ostatnie wiadomości z rozmowy z trenerem AI,</li>
@@ -286,6 +298,39 @@ export const privacyPl: LegalDocument = {
           <p>
             Po rozłączeniu konta w Profilu cofamy dostęp po stronie Stravy i usuwamy pobrane aktywności oraz
             tokeny. W planie zostają tylko dystans i czas przy treningach, które zostały już odhaczone.
+          </p>
+        </>
+      ),
+    },
+    {
+      id: "apple-zdrowie",
+      title: "Apple Zdrowie i Apple Watch",
+      body: (
+        <>
+          <p>
+            Na iPhonie możesz włączyć w Profilu pobieranie biegów z Apple Zdrowie. O dostęp pyta wtedy system
+            iOS – prosimy wyłącznie o odczyt treningów, dystansu i tętna. Niczego nie zapisujemy w Apple
+            Zdrowie.
+          </p>
+          <p>
+            Gdy otwierasz aplikację, telefon odczytuje biegi i marsze z ostatnich 30 dni i wysyła je na nasz
+            serwer: datę, czas, dystans, przewyższenie i przebieg tempa. Tętno zapisujemy tylko wtedy, gdy
+            wyrażasz zgodę na dane o zdrowiu – bez niej serwer je odrzuca. Nie odczytujemy trasy GPS ani
+            żadnych innych danych z Apple Zdrowie, takich jak sen, waga czy kroki.
+          </p>
+          <p>
+            Bieg usunięty w Apple Zdrowie znika także u nas przy kolejnym pobraniu. Po odłączeniu Apple
+            Zdrowie w Profilu nowe biegi przestają się pobierać, a pobrane wcześniej zostają w Twojej
+            historii treningów do usunięcia konta; jeśli chcesz usunąć je wcześniej, napisz do nas. Sam dostęp
+            do danych cofasz w Ustawieniach iPhone’a → Zdrowie.
+          </p>
+          <p>
+            Danych z Apple Zdrowie używamy tylko do odhaczania treningów, oceny biegu i dopasowania planu. Nie
+            używamy ich do reklam ani marketingu, nie sprzedajemy ich i nie przekazujemy brokerom danych.
+          </p>
+          <p>
+            Trening na Apple Watch wysyłasz sam, przyciskiem przy treningu. Trafia on z telefonu do aplikacji
+            Trening przez system iOS, bez udziału naszego serwera.
           </p>
         </>
       ),
@@ -345,6 +390,11 @@ export const privacyPl: LegalDocument = {
                   <td>Strava</td>
                   <td>Źródło Twoich biegów, jeśli połączysz konto</td>
                   <td>Od nas: tylko zapytania o Twoje aktywności</td>
+                </tr>
+                <tr>
+                  <td>Apple (Zdrowie)</td>
+                  <td>Źródło Twoich biegów, jeśli włączysz Apple Zdrowie</td>
+                  <td>Od nas: nic – biegi odczytuje aplikacja na Twoim telefonie</td>
                 </tr>
                 <tr>
                   <td>Open-Meteo</td>
@@ -412,6 +462,10 @@ export const privacyPl: LegalDocument = {
               albo usunięcia konta.
             </li>
             <li>
+              <strong>Biegi z Apple Zdrowie:</strong> do usunięcia biegu w Apple Zdrowie (gdy Apple Zdrowie
+              jest włączone) albo usunięcia konta.
+            </li>
+            <li>
               <strong>Treść wywołań AI w naszych logach:</strong> 30 dni.
             </li>
             <li>
@@ -475,14 +529,15 @@ export const privacyPl: LegalDocument = {
             </li>
           </ul>
           <p>
-            Usuwamy konto i wszystkie powiązane dane – plan, treningi, check-iny, rozmowy, aktywności ze Stravy i
-            zapisy wywołań AI. Zostaje wyłącznie zapis o usunięciu konta (adres e-mail i data) opisany w punkcie
-            10.
+            Usuwamy konto i wszystkie powiązane dane – plan, treningi, check-iny, rozmowy, aktywności ze Stravy i z Apple
+            Zdrowie oraz zapisy wywołań AI. Zostaje wyłącznie zapis o usunięciu konta (adres e-mail i data) opisany w punkcie
+            11.
           </p>
           <p>
             Przy usuwaniu konta – w aplikacji i na Twoją prośbę mailową – cofamy też dostęp aplikacji do Twojego konta Strava, a jeśli
             logujesz się przez Apple – unieważniamy powiązanie z Twoim Apple ID. Dostęp możesz też cofnąć
-            samodzielnie w ustawieniach Stravy, Apple ID albo konta Google.
+            samodzielnie w ustawieniach Stravy, Apple ID albo konta Google, a dostęp do Apple Zdrowie – w
+            Ustawieniach iPhone’a.
           </p>
         </>
       ),
