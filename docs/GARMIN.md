@@ -3,7 +3,7 @@
 *Wersja 0.1 · 13 listopada 2026 · dokument roboczy*
 
 Stan programu Garmin Connect Developer po zmianach z października 2026 i plan, jak podpiąć Garmina do Aloha.
-Powiązane: [`ARCHITECTURE.md`](ARCHITECTURE.md) (moduły `strava` i `health`), [`BUSINESS.md`](BUSINESS.md) (Garmin Coach jako konkurencja).
+Powiązane: [`GARMIN-WNIOSEK.md`](GARMIN-WNIOSEK.md) (gotowe odpowiedzi do formularza Starter), [`ARCHITECTURE.md`](ARCHITECTURE.md) (moduły `strava` i `health`), [`BUSINESS.md`](BUSINESS.md) (Garmin Coach jako konkurencja).
 
 > **Uwaga o źródłach.** Garmin publicznie opisuje tylko poziomy dostępu i listę API. Dokumentacja techniczna
 > (endpointy, schematy, limity) jest dostępna dopiero po zatwierdzeniu w Developer Portal. Ceny i limity
